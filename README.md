@@ -1,6 +1,6 @@
 # Portfolio Starter
 
-This is a static portfolio website for Dhanashekar Raja, a Senior Technical Writer with a product-facing career direction.
+This is a static portfolio website for Dhanashekar Raja, a Senior Technical Writer and Business Analyst with a product-facing career direction.
 
 ## Files
 
