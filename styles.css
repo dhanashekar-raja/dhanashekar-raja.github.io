@@ -107,6 +107,18 @@ body::before {
   color: var(--accent);
 }
 
+.brand:focus-visible,
+.nav-links a:focus-visible,
+.button:focus-visible,
+.text-link:focus-visible,
+.contact-links a:focus-visible,
+.menu-toggle:focus-visible,
+.page-button:focus-visible,
+.page-dot:focus-visible {
+  outline: 3px solid rgba(155, 107, 47, 0.45);
+  outline-offset: 3px;
+}
+
 .menu-toggle {
   display: none;
   border: 1px solid var(--line);
@@ -253,7 +265,7 @@ body::before {
 
 .cover-badge span,
 .fact-label {
-  color: rgba(222, 237, 252, 0.82);
+  color: rgba(255, 250, 240, 0.78);
 }
 
 .cover-badge strong,
@@ -280,7 +292,7 @@ body::before {
 
 .cover-facts p {
   margin: 0.45rem 0 0;
-  color: rgba(239, 246, 255, 0.78);
+  color: rgba(255, 250, 240, 0.76);
 }
 
 .eyebrow {
@@ -307,6 +319,10 @@ h2 {
 
 h3 {
   font-size: 1.3rem;
+}
+
+.card-head h2 {
+  font-size: 1.25rem;
 }
 
 .intro,
@@ -359,6 +375,26 @@ h3 {
   border-color: var(--line);
   background: rgba(255, 255, 255, 0.8);
   color: var(--ink);
+}
+
+.button,
+.contact-links a,
+.page-button,
+.page-dot {
+  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.button:hover,
+.contact-links a:hover,
+.page-button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.button-secondary:hover,
+.contact-links a:hover,
+.page-button:not(:disabled):hover {
+  border-color: rgba(155, 107, 47, 0.35);
+  background: #fffaf0;
 }
 
 .about-grid,
@@ -636,6 +672,11 @@ h3 {
 
   .nav-links.is-open {
     display: flex;
+  }
+
+  .brand {
+    max-width: 12rem;
+    line-height: 1.25;
   }
 
   .page {
